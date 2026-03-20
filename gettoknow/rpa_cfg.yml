@@ -1,0 +1,2 @@
+username: h12425725
+stream_cmd: ffplay -fflags nobuffer -flags low_delay -framedrop -hide_banner -loglevel error -autoexit
